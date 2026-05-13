@@ -19,7 +19,7 @@ La POO es un paradigma de programación que organiza el código en **objetos**, 
 ---
 
 
----
+
 ## 📄 Ejemplos
 
 En este repositorio encontrar varios archivos que funcionan como ejemplos de distintas clases de java, llegando a contener
@@ -33,4 +33,3 @@ En este repositorio encontrar varios archivos que funcionan como ejemplos de dis
 
 Luego eston son imstanciados en el main para ver como se comporyan las clases y la creacion de objetos 
 
----
