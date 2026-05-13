@@ -10,7 +10,19 @@ Este proyecto tiene como objetivo demostrar los conceptos fundamentales de la **
  - Sandra Alberro
 
 ---
-## 🚀 Contenido
+
+
+## 🧠 ¿Qué es la Programación Orientada a Objetos?
+
+La POO es un paradigma de programación que organiza el código en **objetos**, los cuales son instancias de **clases**. Permite modelar problemas del mundo real de manera más intuitiva.
+
+---
+
+
+---
+## 📄 Ejemplos
+
+En este repositorio encontrar varios archivos que funcionan como ejemplos de distintas clases de java, llegando a contener
 
 - Definición de clases
 - Creación de objetos
@@ -19,10 +31,6 @@ Este proyecto tiene como objetivo demostrar los conceptos fundamentales de la **
 - Herencia
 - Polimorfismo
 
----
-
-## 🧠 ¿Qué es la Programación Orientada a Objetos?
-
-La POO es un paradigma de programación que organiza el código en **objetos**, los cuales son instancias de **clases**. Permite modelar problemas del mundo real de manera más intuitiva.
+Luego eston son imstanciados en el main para ver como se comporyan las clases y la creacion de objetos 
 
 ---
